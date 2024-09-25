@@ -1,16 +1,16 @@
 # 什么是PRT?
 
-PRT是粒子'particle'的一种缩写，用于区分其他的particle系统。
+**PRT**是粒子'**particle**'的一种缩写，用于区分其他的**particle**系统。
 
-相对于原版的Dust系统，InnoVault所提供的PRT系统拥有更高的自定义空间，允许开发者更加快捷的实现更为复杂的粒子效果。
+相对于原版的**Dust**系统，**InnoVault**所提供的**PRT**系统拥有更高的自定义空间，允许开发者更加快捷的实现更为复杂的粒子效果。
 
 ## BasePRT
 
-BasePRT是PRT实体的基类，继承它以实现各种特殊粒子效果。
+`BasePRT`是PRT实体的基类，继承它以实现各种特殊粒子效果。
 
-PRT实体的实现和开发过程和弹幕类似。
+**PRT**实体的实现和开发过程和弹幕类似。
 
-每一个PRT实体都是独立的实例，它们互相拥有独立的字段空间，互不干扰。
+每一个**PRT**实体都是独立的实例，它们互相拥有独立的字段空间，互不干扰。
 
 下面展示一个简单的粒子示范，它来自于**InnoVaultExample**
 
@@ -67,11 +67,11 @@ internal class ExamplePRT : BasePRT
 
 在第13行代码 `PRTDrawMode = PRTDrawModeEnum.AdditiveBlend;`这个是设置粒子的绘制模式，它将决定粒子以何种混合模式进行绘制。
 
-`PRTDrawMode `会影响该粒子的实例被分配到那个集合中，这个分配是每帧进行的，也就是说，您可以随时更改实例的 `PRTDrawMode `值，并观察它的实时变化、
+`PRTDrawMode `会影响该粒子的实例被分配到那个集合中，这个分配是每帧进行的，也就是说，您可以随时更改实例的 `PRTDrawMode `值，并观察它的实时变化。
 
 ### AI
 
-这个函数用于进行逻辑更新，在这里编写代码以控制粒子的具体行为
+这个函数用于进行逻辑更新，在这里编写代码以控制粒子的具体行为。
 
 ### PreDraw
 
@@ -81,4 +81,22 @@ internal class ExamplePRT : BasePRT
 
 ### PostDraw
 
-这个绘制函数更新在默认绘制之后，无论 `PreDraw`返回什么都会运行，在多数情况下我们不会使用这个函数
+这个绘制函数更新在默认绘制之后，无论 `PreDraw`返回什么都会运行，在多数情况下我们不会使用这个函数。
+
+## PRTLoader
+
+该类负责PRT系统的绝大部分逻辑更新，是PRT系统的核心。
+
+### NewParticle
+
+我们通常使用这个函数来生成粒子，类似于 `ModProjectile.NewProjectile`，配合 `PRTLoader.GetParticleID<T>`来获取目标粒子的内部ID值。
+
+这是一个使用例子，来自于**InnoVaultExample**
+
+```csharp
+PRTLoader.NewParticle(
+	PRTLoader.GetParticleID<ExamplePRT>()//获取我们的粒子ID，用于生成
+	, player.Center//在玩家位置上生成
+	, Main.rand.NextFloat(MathHelper.TwoPi).ToRotationVector2() * 6//一个随机的方向
+	, Color.White, Main.rand.NextFloat(1, 2));
+```
