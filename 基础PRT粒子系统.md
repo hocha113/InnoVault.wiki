@@ -12,7 +12,7 @@
 
 每一个**PRT**实体都是独立的实例，它们互相拥有独立的字段空间，互不干扰。
 
-下面展示一个简单的粒子示范，它来自于**InnoVaultExample**
+下面展示一个简单的粒子示范，它来自于 **[InnoVaultExample](https://github.com/hocha113/InnoVaultExample/blob/main/Content/ExamplePRTs/ExamplePRT.cs)**
 
 ```csharp
 //我们的第一个PRT粒子，很酷不是吗，它在VaultSword里面被生成，去拿上这把剑来看看效果
