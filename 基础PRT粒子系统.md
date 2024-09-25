@@ -59,27 +59,27 @@ internal class ExamplePRT : BasePRT
 
 接下来，我们逐句讲解这个类的实现
 
-### SetProperty
+* SetProperty
 
 这个函数在PRT实体被生成时调用一次，此时，粒子的ID已经被分配好了，即将装入实体集合进行更新，使用这个函数可以初始化设置这个实例的一些数据，就像 `ModProjectile.SetDefaults`函数。
 
-### PRTDrawMode
+* PRTDrawMode
 
 在第13行代码 `PRTDrawMode = PRTDrawModeEnum.AdditiveBlend;`这个是设置粒子的绘制模式，它将决定粒子以何种混合模式进行绘制。
 
 `PRTDrawMode `会影响该粒子的实例被分配到那个集合中，这个分配是每帧进行的，也就是说，您可以随时更改实例的 `PRTDrawMode `值，并观察它的实时变化。
 
-### AI
+* AI
 
 这个函数用于进行逻辑更新，在这里编写代码以控制粒子的具体行为。
 
-### PreDraw
+* PreDraw
 
 这个绘制函数更新在默认绘制之前，如果您返回 `true`，粒子进行默认的绘制行为，这在大多数时候很有用。
 
 但您也可以选择返回 `false`，这会禁用后续的默认绘制行为，以供您在该函数中编写代码来实现更高程度的自定义绘制。
 
-### PostDraw
+* PostDraw
 
 这个绘制函数更新在默认绘制之后，无论 `PreDraw`返回什么都会运行，在多数情况下我们不会使用这个函数。
 
@@ -87,7 +87,7 @@ internal class ExamplePRT : BasePRT
 
 该类负责PRT系统的绝大部分逻辑更新，是PRT系统的核心。
 
-### NewParticle
+* NewParticle
 
 我们通常使用这个函数来生成粒子，类似于 `ModProjectile.NewProjectile`，配合 `PRTLoader.GetParticleID<T>`来获取目标粒子的内部ID值。
 
