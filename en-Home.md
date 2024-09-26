@@ -14,7 +14,7 @@ Assuming you're using **VS2022** for **TML development**, you just need to set t
 
 You can download the source code, compile it, and get the mod's executable dll file, which you can reference in your project.
 
-For the detailed process, please refer to: [Basic Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/%E6%A8%A1%E7%BB%84%E5%89%8D%E7%BD%AE%E5%BC%95%E7%94%A8 "Click to jump to this section")
+For the detailed process, please refer to: [Basic Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference "Click to jump to this section")
 
 ## Notes
 

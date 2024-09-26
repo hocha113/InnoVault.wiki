@@ -1,6 +1,6 @@
 # ![1727243702853](image/1727243702853.png)欢迎来到 InnoVault Wiki!![1727243710531](image/1727243710531.png)
 
-[English version]()
+[English version](https://github.com/hocha113/InnoVault/wiki/en-Home)
 
 ## 这个项目是做什么的？
 
