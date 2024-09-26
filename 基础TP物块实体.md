@@ -1,3 +1,5 @@
+[English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity)
+
 # 什么是TileProcessor？
 
 `TileProcessor`是一种功能类似于 `TileEntity`的实体，它附着在物块上，进行独立的逻辑更新和绘制更新，用于制作各种关于物块的高级效果
