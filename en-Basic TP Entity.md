@@ -6,7 +6,7 @@ The difference between `TileProcessor` and `TileEntity` is that `TileProcessor` 
 
 ## Inheritance and Usage of TileProcessor
 
-The best way to understand the functionality of a class is to read example code directly. Here is an example of using a `TileProcessor` entity, which comes from [InnoVaultExample](https://github.com/hocha113/InnoVaultExample/blob/main/Content/ExampleTileProcessors/ExampleWorkbenchTP.cs).
+The best way to understand the functionality of a class is to read example code directly. Here is an example of using a `TileProcessor` entity, which comes from [InnoVaultExample](https://github.com/hocha113/InnoVaultExample/blob/en_annotation/Content/ExampleTileProcessors/ExampleWorkbenchTP.cs).
 
 ```csharp
 // We recommend adding the TP suffix to any subclass of TileProcessor.
