@@ -1,5 +1,3 @@
-[English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI)
-
 # What is UIHandle?
 
 This is a general UI system. Inheriting from `UIHandle` allows the code to be automatically managed by the UI system, handling both logical updates and drawing updates.
