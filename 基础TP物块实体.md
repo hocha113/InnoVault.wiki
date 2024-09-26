@@ -67,5 +67,3 @@ public override int TargetTileID => TileID.WorkBenches;
 根据第9行代码，这个使用例制作了一个依附于物块ID为 `TileID.WorkBenches`的 `TileProcessor`实体，这意味着在游戏中，世界里面的所有工作台物块都会被附加上一个专属实体
 
 这是这个示例的效果演示:
-
-![1727340587023](image/基础TP物块实体/1727340587023.png)
