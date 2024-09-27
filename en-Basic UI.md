@@ -49,6 +49,6 @@ internal class ExampleUI : UIHandle
 }
 ```
 
-This usage example is best viewed in conjunction with [ExampleButtonUI](https://github.com/hocha113/InnoVaultExample/blob/main/Content/ExampleUIs/ExampleButtonUI.cs).
+This usage example is best viewed in conjunction with [ExampleButtonUI](https://github.com/hocha113/InnoVaultExample/blob/en_annotation/Content/ExampleUIs/ExampleButtonUI.cs).
 
 Together, they demonstrate how different UI elements should interact with each other.
