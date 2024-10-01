@@ -32,16 +32,16 @@ It is recommended to use [TmodUnpacker](https://github.com/IVogel/tModUnpacker) 
 
 In the resource explorer of your mod project, right-click on **Dependencies**.
 
-![1727245081421](image//1727245081421.png)
+![en_1727245081421](image//en_1727245081421.png)
 
 You will see this interface; click **Add Shared Project Reference** on the left.
 
-![1727245189752](image/1727245189752.png)
+![en_1727245189752](image/en_1727245189752.png)
 
 Click **Browse**.
 
-![1727245256136](image/1727245256136.png)
+![en_1727245256136](image/en_1727245256136.png)
 
 Find the path where you placed the InnoVault.dll file, select the InnoVault.dll file, and click **Add**.
 
-![1727245359034](image/1727245359034.png)
+![en_1727245359034](image/en_1727245359034.png)
