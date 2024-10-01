@@ -34,7 +34,7 @@ In the resource explorer of your mod project, right-click on **Dependencies**.
 
 ![en_1727245081421](image//en_1727245081421.png)
 
-You will see this interface; click **Add Shared Project Reference** on the left.
+You will see this interface; click **Add Project Reference** on the left.
 
 ![en_1727245189752](image/en_1727245189752.png)
 
