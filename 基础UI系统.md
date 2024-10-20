@@ -1,9 +1,10 @@
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI)
+
 # 什么是UIHandle？
 
 这是一个通用的UI系统，继承 `UIHandle`可以让代码自动被UI系统管理，处理逻辑更新和绘制更新
 
-在使用 `UIHandle`过程中，我们最需要关心的是 `Update`和 `Draw`函数，它们风别负责逻辑更新于绘制更新
+在使用 `UIHandle`过程中，我们最需要关心的是 `Update`和 `Draw`函数，它们分别负责逻辑更新于绘制更新
 
 下面是一个使用例，它来自于 [InnoVaultExample](https://github.com/hocha113/InnoVaultExample/blob/main/Content/ExampleUIs/ExampleUI.cs)
 
