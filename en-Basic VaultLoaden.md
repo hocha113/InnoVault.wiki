@@ -118,7 +118,7 @@ public class AssetClass1
     public static SoundStyle ClickSound;
 
     // Auto-inferred as Texture (field name used: ButtonBackground)
-    [VaultLoaden("Assets/Textures/", AssetMode.Texture)]
+    [VaultLoaden("Assets/Textures/")]
     public static Asset<Texture2D> ButtonBackground;
 
     // Namespace replacement example
