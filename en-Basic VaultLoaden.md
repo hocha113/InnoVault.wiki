@@ -110,27 +110,54 @@ public static Asset<Texture2D> ExtraBarTex;
 ## Example Summary
 
 ```csharp
-// Auto-inferred as Sound
-[VaultLoaden("Assets/Sounds/Click")]
-public static SoundStyle ClickSound;
+public class AssetClass1
+{
+    // Auto-inferred as Sound
+    [VaultLoaden("Assets/Sounds/Click")]
+    public static SoundStyle ClickSound;
 
-// Auto-inferred as Texture (field name used: ButtonBackground)
-[VaultLoaden("Assets/Textures/", AssetMode.Texture)]
-public static Asset<Texture2D> ButtonBackground;
+    // Auto-inferred as Texture (field name used: ButtonBackground)
+    [VaultLoaden("Assets/Textures/", AssetMode.Texture)]
+    public static Asset<Texture2D> ButtonBackground;
 
-// Namespace replacement example
-[VaultLoaden("{@namespace}/Icons/Warning", AssetMode.Texture)]
-public static Asset<Texture2D> WarningIcon;
+    // Namespace replacement example
+    [VaultLoaden("{@namespace}/Icons/Warning", AssetMode.Texture)]
+    public static Asset<Texture2D> WarningIcon;
 
-// Load effect and specify pass name
-[VaultLoaden("Effects/Beam", AssetMode.Effects, "GlowPass")]
-public static Asset<Effect> BeamEffect;
+    // Load effect and specify pass name
+    [VaultLoaden("Effects/Beam", AssetMode.Effects, "GlowPass")]
+    public static Asset<Effect> BeamEffect;
 
-// Load ArmorShaderData
-[VaultLoaden("Effects/Armor/ColdShader", AssetMode.ArmorShader)]
-public static ArmorShaderData ColdArmorShader;
+    // Load ArmorShaderData
+    [VaultLoaden("Effects/Armor/ColdShader", AssetMode.ArmorShader)]
+    public static ArmorShaderData ColdArmorShader;
 
-// Load resource from another mod
-[VaultLoaden("@OtherMod/Textures/Cursor", AssetMode.Texture)]
-public static Asset<Texture2D> OtherCursor;
+    // Load resource from another mod
+    [VaultLoaden("@OtherMod/Textures/Cursor", AssetMode.Texture)]
+    public static Asset<Texture2D> OtherCursor;
+}
+
+// Automatically load resource members from AssetClass2 in the "Assets/Image/" folder
+[VaultLoaden("Assets/Image/")]
+public class AssetClass2
+{
+    public static Asset<Texture2D> Image1; // Loads "Assets/Image/Image1"
+    public static Asset<Texture2D> Image2; // Loads "Assets/Image/Image2"
+    public static Asset<Texture2D> Image3; // Loads "Assets/Image/Image3"
+}
+
+// It's optional to end the path with '/', the system will automatically append it if missing
+[VaultLoaden("Assets/Image")]
+public class AssetClass3
+{
+    public static Asset<Texture2D> Image1; // Loads "Assets/Image/Image1"
+    public static Asset<Texture2D> Image2; // Loads "Assets/Image/Image2"
+    public static Asset<Texture2D> Image3; // Loads "Assets/Image/Image3"
+    
+    // Class-level and member-level tags do not conflict; 
+    // members with their own tag will be skipped by the class-level loader
+    [VaultLoaden("@OtherMod/Textures/")]
+    public static Asset<Texture2D> MyFaceImage; // Loads "OtherMod/Textures/MyFaceImage"
+}
+
 ```
