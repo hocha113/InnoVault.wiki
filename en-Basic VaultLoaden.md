@@ -17,6 +17,7 @@
 | Texture            | `Asset<Texture2D>`             | `AssetMode.Texture`      |
 | Shader (.xnb)      | `Asset<Effect>`                | `AssetMode.Effects`      |
 | Armor Shader       | `ArmorShaderData`              | `AssetMode.ArmorShader`  |
+| Misc Shader   | `MiscShaderData`            | `AssetMode.MiscShader`|
 
 ## Usage
 
