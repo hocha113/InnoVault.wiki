@@ -4,11 +4,22 @@
 
 ## 这个项目是做什么的？
 
-**InnoVault**是一个羽量级的**API**模组，它为社区开发者提供一些简易的代码支持。
+**InnoVault**（当前版本 **1.9.89**）是一个羽量级的**API**模组，它为社区开发者提供一系列便捷的代码支持。
 
-目前包含粒子系统、物块实体系统、UI系统的基本库实现
+目前包含以下核心系统：
 
-您可以使用它来实现任何效果，无需从最基础的代码开始搭建
+| 系统 | 说明 | 文档 |
+|------|------|------|
+| **VaultLoaden 自动资源加载** | 通过特性标签自动加载纹理、音效、着色器等资源 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) |
+| **PRT 粒子系统** | 高度自定义的粒子效果系统，支持多种混合模式 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) |
+| **TP 物块实体系统** | 功能强大的物块处理器，支持网络同步与持久化存储 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
+| **UI 系统** | 灵活的UI框架，支持多层渲染与独立逻辑更新 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |
+| **SaveContent 保存系统** | 基于 NBT 的泛型数据持久化框架 | [查看文档](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) |
+| **Override 覆写系统** | 物品/玩家/NPC 行为覆写（ItemOverride、PlayerOverride、NPCOverride） | [查看文档](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) |
+| **SyncVar 网络同步** | 基于特性标签的字段网络自动同步 | [查看文档](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) |
+| **Actor 实体系统** | 独立于原生实体的自定义实体框架，支持多层绘制与网络同步 | [查看文档](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) |
+
+您可以使用它来实现各种效果，无需从最基础的代码开始搭建。
 
 ## 如何使用这个模组？
 
@@ -17,6 +28,10 @@
 您可以下载源代码自行编译，以获得模组的dll可执行文件，并在项目中引用。
 
 具体的操作过程请查看:[基本模组前置引用](https://github.com/hocha113/InnoVault/wiki/%E6%A8%A1%E7%BB%84%E5%89%8D%E7%BD%AE%E5%BC%95%E7%94%A8 "点击跳转该章节")
+
+## 示例模组
+
+推荐参考 **[InnoVaultExample](https://github.com/hocha113/InnoVaultExample)** 项目，其中包含了各系统的实际使用示例。
 
 ## 注意事项
 
