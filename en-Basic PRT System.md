@@ -267,3 +267,11 @@ public class MyGlobalPRT : GlobalPRT
 BasePRT prt = Mod.FindPRT<ExamplePRT>();
 BasePRT prt2 = Mod.FindPRT("ExamplePRT");
 ```
+
+---
+
+## Navigation
+
+| Previous | Next |
+|----------|------|
+| [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) | [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) |

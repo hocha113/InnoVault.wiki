@@ -217,3 +217,11 @@ internal class ExampleButtonUI : UIHandle
 ### About DrawPosition
 
 It's recommended to consistently use `DrawPosition` as your draw origin — this makes it easy to implement overall UI movement, animations, and similar effects.
+
+---
+
+## Navigation
+
+| Previous | Next |
+|----------|------|
+| [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) | [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) |

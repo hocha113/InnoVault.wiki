@@ -38,3 +38,11 @@ It is recommended to refer to the **[InnoVaultExample](https://github.com/hocha1
 Developers are free to use, edit, and modify the source code of **InnoVault**, but please do not embed the source code directly into your mod, as it violates the mod's open-source policy.
 
 Although not recommended, you can directly embed the **InnoVault** dll file and reference it internally. In this case, you do not need to set **InnoVault** as a prerequisite, but if you choose to do so, please mention **InnoVault** in your mod's description.
+
+---
+
+## Navigation
+
+| Previous | Next |
+|----------|------|
+| [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) | [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) |

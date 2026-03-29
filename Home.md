@@ -38,3 +38,11 @@
 开发者可以自行使用**InnoVault**的源代码并进行编辑和修改，但请不要直接将源代码内置到您的模组中，这会违反模组的开源规定。
 
 虽然我不推荐，但您可以直接内置**InnoVault**的dll执行文件并进行内部引用，这样可以不用将**InnoVault**作为前置，但如果您要这样做，请在模组简介中提及**InnoVault**。
+
+---
+
+## 导航
+
+| 上一页 | 下一页 |
+|--------|--------|
+| [Actor实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) | [模组前置引用](https://github.com/hocha113/InnoVault/wiki/模组前置引用) |

@@ -352,3 +352,11 @@ public class MyGlobalTP : GlobalTileProcessor
 TileProcessor tp = Mod.FindTP<ExampleWorkbenchTP>();
 TileProcessor tp2 = Mod.FindTP("ExampleWorkbenchTP");
 ```
+
+---
+
+## 导航
+
+| 上一页 | 下一页 |
+|--------|--------|
+| [基础PRT粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) | [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |

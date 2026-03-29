@@ -330,3 +330,11 @@ public class VaultAsset : IVaultLoader
     public static Asset<Texture2D> GearWheel;         // Assets/GearWheel
 }
 ```
+
+---
+
+## Navigation
+
+| Previous | Next |
+|----------|------|
+| [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) | [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) |
