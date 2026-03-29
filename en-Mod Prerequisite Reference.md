@@ -1,8 +1,10 @@
+[中文版本](https://github.com/hocha113/InnoVault/wiki/模组前置引用)
+
 ## Configuring the Mod Prerequisite Environment
 
 This is the first and most crucial step.
 
-In your mod project's **build.txt**, add **modReferences = InnoVault@1.0**.
+In your mod project's **build.txt**, add **modReferences = InnoVault@1.9**.
 
 Here, **modReferences** indicates the setup of the prerequisite environment, while the subsequent assignment specifies the prerequisite mod that needs to be referenced.
 
@@ -14,11 +16,11 @@ The basic format is **modReferences = [Mod1 Internal Name]@[Mod1 Minimum Version
 
 This allows your mod to use multiple prerequisites.
 
-For example, writing: **modReferences = CalamityMod@2.0.4.3, InnoVault@1.0** lets your mod use both **CalamityMod** and **InnoVault** as prerequisites.
+For example, writing: **modReferences = CalamityMod@2.0.4.3, InnoVault@1.9** lets your mod use both **CalamityMod** and **InnoVault** as prerequisites.
 
 ## How to Obtain InnoVault.dll
 
-You can clone the project’s source code and compile it in your development environment, which will allow you to find the file in the InnoVault/bin/Debug/net8.0 path.
+You can clone the project's source code and compile it in your development environment, which will allow you to find the file in the InnoVault/bin/Debug/net8.0 path.
 
 The specific path may vary depending on individual developers' environment configurations.
 
@@ -45,3 +47,51 @@ Click **Browse**.
 Find the path where you placed the InnoVault.dll file, select the InnoVault.dll file, and click **Add**.
 
 ![en_1727245359034](image/en_1727245359034.png)
+
+## Basic Project Structure
+
+After completing the reference, your build.txt should look similar to:
+
+```
+displayName = MyMod
+author = YourName
+version = 0.1
+modReferences = InnoVault@1.9
+```
+
+## IVaultLoader Interface
+
+InnoVault provides the `IVaultLoader` interface for executing custom logic at various stages of mod loading. Your class can implement this interface to participate in InnoVault's loading pipeline:
+
+```csharp
+public class MyLoader : IVaultLoader
+{
+    // Called before Mod.Load
+    public void LoadData() { }
+    
+    // Load client resources (at the end of Mod.Load)
+    public void LoadAsset() { }
+    
+    // Setup data (at the end of Mod.Load)
+    public void SetupData() { }
+    
+    // Add recipes
+    public void AddRecipesData() { }
+    
+    // Unload data (at the end of Mod.Unload)
+    public void UnLoadData() { }
+}
+```
+
+## Next Steps
+
+Once configuration is complete, you can start using the various systems provided by InnoVault:
+
+- [VaultLoaden Auto Resource Loading](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden)
+- [PRT Particle System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
+- [TP Tile Entity System](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity)
+- [UI System](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI)
+- [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System)
+- [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System)
+- [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync)
+- [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
