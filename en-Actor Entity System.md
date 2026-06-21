@@ -311,6 +311,6 @@ public class MyItem : ModItem
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) |
+| Previous | Home | Next |
+|----------|------|------|
+| [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [DataModules System](https://github.com/hocha113/InnoVault/wiki/en-DataModules-System) |

@@ -367,6 +367,6 @@ public class MyGlobalUI : GlobalUIHandle
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) | [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) |

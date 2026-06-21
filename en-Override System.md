@@ -349,6 +349,6 @@ public override bool CanOverride() {
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) | [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) |
+| Previous | Home | Next |
+|----------|------|------|
+| [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) |

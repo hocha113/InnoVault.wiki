@@ -335,6 +335,6 @@ public class VaultAsset : IVaultLoader
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) | [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) |

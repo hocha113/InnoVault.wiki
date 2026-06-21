@@ -1,3 +1,5 @@
+[English version](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
+
 # Actor 实体系统
 
 > InnoVault 提供了一套独立于 Terraria 原生实体的 **Actor 系统**，支持自定义实体的生成、AI 更新、多层绘制与网络同步。
@@ -309,6 +311,6 @@ public class MyItem : ModItem
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [DataModules数据模块](https://github.com/hocha113/InnoVault/wiki/DataModules数据模块) |

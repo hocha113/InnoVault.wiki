@@ -1,3 +1,5 @@
+[English version](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System)
+
 # SaveContent 保存系统
 
 > InnoVault 提供了一套基于 NBT（`TagCompound`）的泛型保存框架，支持模组级别和世界级别的数据持久化。
@@ -218,6 +220,6 @@ public class MySystem : ModSystem
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) | [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) |

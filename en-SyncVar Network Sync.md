@@ -200,11 +200,23 @@ public class SyncVarAttribute : Attribute { }
 |--------|-------------|
 | `RegisterSyncType<T>(writer, reader)` | Register serialization methods for a custom type |
 | `GetSyncVars(Type)` | Get all `[SyncVar]` member list for a specified type (cached) |
+| `Send(object, BinaryWriter)` | Write all `[SyncVar]` fields of an object to the stream |
+| `Receive(object, BinaryReader)` | Read from the stream and set all `[SyncVar]` fields on an object |
+
+---
+
+## Notes
+
+1. **Properties must be readable and writable**: properties marked `[SyncVar]` need both `get` and `set`
+2. **Registered types only**: fields of unregistered types are silently skipped
+3. **Reflection cache**: the first access to a type collects member info via reflection; later calls use the cache
+4. **No collection types**: `List`, `Dictionary`, etc. require custom handling via `RegisterSyncType`
+5. **Local data unaffected**: fields not marked `[SyncVar]` are not included in network serialization
 
 ---
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System) | [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) |

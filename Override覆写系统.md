@@ -1,3 +1,5 @@
+[English version](https://github.com/hocha113/InnoVault/wiki/en-Override-System)
+
 # Override 覆写系统
 
 > InnoVault 提供了三类 Override 基类，用于**以单实例方式覆写**物品、玩家、NPC 的行为，无需修改原始代码。
@@ -347,6 +349,6 @@ public override bool CanOverride() {
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) | [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) |

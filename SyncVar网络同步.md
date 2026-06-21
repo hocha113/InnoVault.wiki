@@ -1,3 +1,5 @@
+[English version](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync)
+
 # SyncVar 网络同步
 
 > InnoVault 提供基于特性标签 `[SyncVar]` 的**自动网络同步**机制，只需标记字段即可在多人游戏中自动序列化/反序列化。
@@ -215,6 +217,6 @@ public class SyncVarAttribute : Attribute { }
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) | [Actor实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [Actor实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) |

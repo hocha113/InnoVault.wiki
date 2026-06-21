@@ -1,4 +1,4 @@
-﻿[Chinese version](https://github.com/hocha113/InnoVault/wiki/%E5%9F%BA%E7%A1%80PRT%E7%B2%92%E5%AD%90%E7%B3%BB%E7%BB%9F)
+﻿[中文版本](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统)
 
 # What is PRT?
 
@@ -384,6 +384,6 @@ BasePRT prt2 = Mod.FindPRT("ExamplePRT");
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) | [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) |

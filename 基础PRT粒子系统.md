@@ -380,6 +380,6 @@ BasePRT prt2 = Mod.FindPRT("ExamplePRT");
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) | [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |

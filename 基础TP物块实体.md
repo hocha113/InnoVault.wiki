@@ -357,6 +357,6 @@ TileProcessor tp2 = Mod.FindTP("ExampleWorkbenchTP");
 
 ## 导航
 
-| 上一页 | 下一页 |
-|--------|--------|
-| [基础PRT粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) | [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |
+| 上一页 | 首页 | 下一页 |
+|--------|------|--------|
+| [基础PRT粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |

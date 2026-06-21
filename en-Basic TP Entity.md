@@ -357,6 +357,6 @@ TileProcessor tp2 = Mod.FindTP("ExampleWorkbenchTP");
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) | [Basic UI](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic UI](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI) |

@@ -363,6 +363,6 @@ public class MyGlobalUI : GlobalUIHandle
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) | [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) |

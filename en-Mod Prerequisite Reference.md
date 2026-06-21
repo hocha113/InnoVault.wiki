@@ -95,11 +95,14 @@ Once configuration is complete, you can start using the various systems provided
 - [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System)
 - [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync)
 - [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
+- [DataModules System](https://github.com/hocha113/InnoVault/wiki/en-DataModules-System)
+- [Narrative System](https://github.com/hocha113/InnoVault/wiki/en-Narrative-System)
+- [Models3D System](https://github.com/hocha113/InnoVault/wiki/en-Models3D-System)
 
 ---
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) |

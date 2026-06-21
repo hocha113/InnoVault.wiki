@@ -10,6 +10,7 @@ It currently includes the following core systems:
 
 | System | Description | Documentation |
 |--------|-------------|---------------|
+| **Mod Prerequisite Reference** | build.txt setup, DLL reference, and IVaultLoader integration | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) |
 | **VaultLoaden Auto Resource Loading** | Automatically loads textures, sounds, shaders, etc. via attributes | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) |
 | **PRT Particle System** | Highly customizable particle system with multiple blend modes | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) |
 | **TP Tile Entity System** | Powerful tile processor with network sync and persistent storage | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) |
@@ -18,6 +19,28 @@ It currently includes the following core systems:
 | **Override System** | Item/Player/NPC behavior override (ItemOverride, PlayerOverride, NPCOverride) | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Override-System) |
 | **SyncVar Network Sync** | Attribute-based automatic field network synchronization | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) |
 | **Actor Entity System** | Custom entity framework independent of vanilla entities, with multi-layer drawing and network sync | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) |
+| **DataModules System** | Generic modular save units; multi-module NBT aggregation (quests, favor, narrative) | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-DataModules-System) |
+| **Narrative System** | Declarative dialogue / choices / popups; Policy scheduling and progress store | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Narrative-System) |
+| **Models3D System** | OBJ / glTF loading, skinned animation, layered 3D rendering (RenderHandle pipeline) | [View Docs](https://github.com/hocha113/InnoVault/wiki/en-Models3D-System) |
+
+## Suggested Reading Order
+
+Read in this order for a guided tour of InnoVault (each page's **Previous | Home | Next** footer matches this chain):
+
+1. [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) — build.txt and DLL setup
+2. [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) — auto resource loading
+3. [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) — particle effects
+4. [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) — tile processors
+5. [Basic UI](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI) — UIHandle framework
+6. [SaveContent Save System](https://github.com/hocha113/InnoVault/wiki/en-SaveContent-Save-System) — NBT persistence
+7. [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System) — item/player/NPC overrides
+8. [SyncVar Network Sync](https://github.com/hocha113/InnoVault/wiki/en-SyncVar-Network-Sync) — field network sync
+9. [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) — custom entities
+10. [DataModules System](https://github.com/hocha113/InnoVault/wiki/en-DataModules-System) — modular save units
+11. [Narrative System](https://github.com/hocha113/InnoVault/wiki/en-Narrative-System) — dialogue and narrative
+12. [Models3D System](https://github.com/hocha113/InnoVault/wiki/en-Models3D-System) — 3D models and animation
+
+**Advanced reading order:** DataModules, Narrative, and Models3D follow「5-min quick start → Level 1/2/3 → API reference → FAQ」. For narrative persistence, read DataModules before Narrative.
 
 You can use it to achieve various effects without having to build everything from scratch.
 
@@ -43,6 +66,6 @@ Although not recommended, you can directly embed the **InnoVault** dll file and 
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System) | [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Models3D System](https://github.com/hocha113/InnoVault/wiki/en-Models3D-System) | Home | [Mod Prerequisite Reference](https://github.com/hocha113/InnoVault/wiki/en-Mod-Prerequisite-Reference) |

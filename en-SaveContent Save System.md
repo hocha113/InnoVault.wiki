@@ -206,6 +206,6 @@ public class PlayerStats : SaveMod
 
 ## Navigation
 
-| Previous | Next |
-|----------|------|
-| [Basic UI](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI) | [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System) |
+| Previous | Home | Next |
+|----------|------|------|
+| [Basic UI](https://github.com/hocha113/InnoVault/wiki/en-Basic-UI) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Override System](https://github.com/hocha113/InnoVault/wiki/en-Override-System) |
