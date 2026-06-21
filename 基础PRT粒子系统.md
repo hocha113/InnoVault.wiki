@@ -272,7 +272,7 @@ PRTLoader.AddParticle(prt);
 
 ## PRTRender
 
-`PRTRender` 是PRT系统的渲染器，继承自 `RenderHandle`，通过 `RenderHandleLoader` 的多个钩子在不同渲染阶段自动触发，无需手动注册。
+`PRTRender` 是PRT系统的渲染器，继承自 `RenderHandle`，通过 `RenderHandleLoader` 的多个钩子在不同渲染阶段自动触发，无需手动注册。管线细节见 **[RenderHandle 渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线)**。
 
 开发者一般不需要直接调用 `PRTRender`，但理解其工作方式有助于正确使用 `RenderLayer`。
 
@@ -382,4 +382,4 @@ BasePRT prt2 = Mod.FindPRT("ExamplePRT");
 
 | 上一页 | 首页 | 下一页 |
 |--------|------|--------|
-| [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
+| [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) | [首页](https://github.com/hocha113/InnoVault/wiki/Home) | [RenderHandle渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) |

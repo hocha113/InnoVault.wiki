@@ -22,7 +22,7 @@
 
 - 服务端逻辑或碰撞判定 → 用 NPC / Projectile / [Actor 实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统)
 - 纯 2D 精灵特效 → [基础 PRT 粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统)
-- 复杂后处理全屏管线 → 自定义 `RenderHandle`（见下文）
+- 复杂后处理全屏管线 → 自定义 `RenderHandle`（见 [RenderHandle 渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线)）
 
 ### 临时绘制 vs 常驻实例
 
@@ -202,9 +202,9 @@ _instance = new Model3DInstance(model) {
 | `RenderHandle` | 抽象基类，管理 RT / 分层钩子；PRT、Models3D 等均为此体系 |
 | `Model3DRenderer.Instance` | 当前活跃单例 |
 | 原子 API | `DrawInstance` / `DrawMeshGroup` / `BuildWorldMatrix` 等，可在**自定义 `RenderHandle`** 中复用加载与矩阵基础设施 |
-| 与 PRT 关系 | 同属 RenderHandle 管线；见 [基础 PRT 粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) |
+| 与 PRT 关系 | 同属 RenderHandle 管线；见 [RenderHandle 渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) |
 
-> RenderHandle 暂无独立 Wiki 页；扩展全屏后处理或自定义捕获阶段时，可参考 `Model3DRenderer` 源码与 PRT 的 RenderHandle 用法。
+> 全屏后处理、自定义捕获阶段、`Weight` 排序与 SpriteBatch 契约详见 **[RenderHandle 渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线)**。
 
 ### 完整示例（带动画 Boss 装饰）
 
@@ -323,7 +323,8 @@ public class BossDecor : ModNPC
 ## 相关模块
 
 - [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) — `[VaultLoaden]` 加载模型
-- [基础 PRT 粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) — 同 RenderHandle 管线
+- [RenderHandle 渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) — 共享渲染基类与后处理
+- [基础 PRT 粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) — `PRTRender` 实现
 - [Actor 实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) — 世界实体 + 3D 装饰配合
 
 ---

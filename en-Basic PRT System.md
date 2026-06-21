@@ -278,7 +278,7 @@ PRTLoader.AddParticle(prt);
 
 ## PRTRender
 
-`PRTRender` is the PRT system's renderer. It inherits from `RenderHandle` and is triggered automatically at multiple rendering stages by `RenderHandleLoader` — no manual registration required.
+`PRTRender` is the PRT system's renderer. It inherits from `RenderHandle` and is triggered automatically at multiple rendering stages by `RenderHandleLoader` — no manual registration required. For pipeline details see **[RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline)**.
 
 Most developers will not need to call `PRTRender` directly, but understanding how it works helps you use `RenderLayer` correctly.
 
@@ -386,4 +386,4 @@ BasePRT prt2 = Mod.FindPRT("ExamplePRT");
 
 | Previous | Home | Next |
 |----------|------|------|
-| [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [Basic TP Entity](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity) |
+| [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden) | [Home](https://github.com/hocha113/InnoVault/wiki/en-Home) | [RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline) |

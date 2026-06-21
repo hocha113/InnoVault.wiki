@@ -13,6 +13,7 @@
 | **模组前置引用** | build.txt 配置、DLL 引用与 IVaultLoader 接入 | [查看文档](https://github.com/hocha113/InnoVault/wiki/模组前置引用) |
 | **VaultLoaden 自动资源加载** | 通过特性标签自动加载纹理、音效、着色器等资源 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) |
 | **PRT 粒子系统** | 高度自定义的粒子效果系统，支持多种混合模式 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) |
+| **RenderHandle 渲染管线** | 客户端分层绘制与 RT 后处理；PRT / Models3D / Actor 的共享渲染基类 | [查看文档](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) |
 | **TP 物块实体系统** | 功能强大的物块处理器，支持网络同步与持久化存储 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
 | **UI 系统** | 灵活的UI框架，支持多层渲染与独立逻辑更新 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |
 | **SaveContent 保存系统** | 基于 NBT 的泛型数据持久化框架 | [查看文档](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) |
@@ -30,17 +31,18 @@
 1. [模组前置引用](https://github.com/hocha113/InnoVault/wiki/模组前置引用) — 配置 build.txt 与 DLL 引用
 2. [基础自动加载标签](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) — VaultLoaden 资源加载
 3. [基础PRT粒子系统](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) — 粒子效果
-4. [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) — 物块处理器
-5. [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) — UIHandle 界面
-6. [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) — NBT 持久化
-7. [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) — 物品/玩家/NPC 覆写
-8. [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) — 字段网络同步
-9. [Actor实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) — 自定义实体
-10. [DataModules数据模块](https://github.com/hocha113/InnoVault/wiki/DataModules数据模块) — 模块化保存
-11. [Narrative叙事系统](https://github.com/hocha113/InnoVault/wiki/Narrative叙事系统) — 对话与叙事
-12. [Models3D三维模型系统](https://github.com/hocha113/InnoVault/wiki/Models3D三维模型系统) — 3D 模型与动画
+4. [RenderHandle渲染管线](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) — 分层绘制与后处理
+5. [基础TP物块实体](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) — 物块处理器
+6. [基础UI系统](https://github.com/hocha113/InnoVault/wiki/基础UI系统) — UIHandle 界面
+7. [SaveContent保存系统](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) — NBT 持久化
+8. [Override覆写系统](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) — 物品/玩家/NPC 覆写
+9. [SyncVar网络同步](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) — 字段网络同步
+10. [Actor实体系统](https://github.com/hocha113/InnoVault/wiki/Actor实体系统) — 自定义实体
+11. [DataModules数据模块](https://github.com/hocha113/InnoVault/wiki/DataModules数据模块) — 模块化保存
+12. [Narrative叙事系统](https://github.com/hocha113/InnoVault/wiki/Narrative叙事系统) — 对话与叙事
+13. [Models3D三维模型系统](https://github.com/hocha113/InnoVault/wiki/Models3D三维模型系统) — 3D 模型与动画
 
-**进阶系统阅读建议：** DataModules、Narrative、Models3D 均按「五分钟上手 → Level 1/2/3 递进 → API 速查 → FAQ」组织；叙事进度持久化请先读 DataModules 再读 Narrative。
+**进阶系统阅读建议：** RenderHandle、DataModules、Narrative、Models3D 均按「五分钟上手 → Level 1/2/3 递进 → API 速查 → FAQ」组织；叙事进度持久化请先读 DataModules 再读 Narrative。读 Models3D 前建议先了解 RenderHandle 管线。
 
 您可以使用它来实现各种效果，无需从最基础的代码开始搭建。
 

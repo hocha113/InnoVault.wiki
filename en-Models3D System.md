@@ -22,7 +22,7 @@
 
 - Server logic or hitboxes → NPC / Projectile / [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
 - Pure 2D sprite FX → [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
-- Full-screen post-process pipelines → custom `RenderHandle` (see below)
+- Full-screen post-process pipelines → custom `RenderHandle` (see [RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline))
 
 ### Transient vs persistent
 
@@ -199,9 +199,9 @@ Global: `Model3DRenderer.GlobalLighting`; per-instance: `Model3DRenderer.Resolve
 | `RenderHandle` | Abstract base managing RTs and stage hooks; PRT and Models3D use this |
 | `Model3DRenderer.Instance` | Active singleton |
 | Atomic API | `DrawInstance`, `DrawMeshGroup`, `BuildWorldMatrix`, etc. — reuse in **custom `RenderHandle`** |
-| vs PRT | Same pipeline; see [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) |
+| vs PRT | Same pipeline; see [RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline) |
 
-> No dedicated RenderHandle wiki page yet; for full-screen post-process or custom capture, study `Model3DRenderer` source and PRT's RenderHandle usage.
+> Full-screen post-process, custom capture stages, `Weight` ordering, and SpriteBatch contracts: **[RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline)**.
 
 ### Full example (animated boss decor)
 
@@ -320,7 +320,8 @@ public class BossDecor : ModNPC
 ## Related modules
 
 - [Basic VaultLoaden](https://github.com/hocha113/InnoVault/wiki/en-Basic-VaultLoaden)
-- [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
+- [RenderHandle Pipeline](https://github.com/hocha113/InnoVault/wiki/en-RenderHandle-Pipeline) — shared render base and post-process
+- [Basic PRT System](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System) — `PRTRender` implementation
 - [Actor Entity System](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
 
 ---
