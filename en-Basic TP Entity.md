@@ -2,15 +2,15 @@
 
 # What is TileProcessor?
 
-`TileProcessor` is an entity similar to `TileEntity` that attaches to tiles and performs independent logical updates and drawing updates, used for creating various advanced tile effects.
+`TileProcessor` attaches to tiles as an independent entity (similar to `TileEntity`) for per-tile logic and draw.
 
-The differences from `TileEntity`:
-- **More independent**: `TileProcessor` is a completely independent entity system — no need to write any special logic in Tile code
-- **Auto-mounting**: Just specify `TargetTileID`, and the system automatically creates TP entities for all matching tiles in the world
-- **Built-in network sync**: Provides a complete multiplayer data synchronization solution
-- **Persistent storage**: Supports `SaveData`/`LoadData` for world save data persistence
-- **Multi-layer drawing**: Provides four draw layers: `PreTileDraw`, `BackDraw`, `Draw`, `FrontDraw`
-- **Performance optimization**: Supports `IdleDistance` to automatically pause updates for distant entities
+Differences from `TileEntity`:
+- **More independent**: Standalone entity system; no special logic in Tile code
+- **Auto-mounting**: Set `TargetTileID`; matching tiles get TP entities automatically
+- **Built-in net sync**: Multiplayer field sync out of the box
+- **Persistence**: `SaveData` / `LoadData` for world save
+- **Multi-layer draw**: `PreTileDraw`, `BackDraw`, `Draw`, `FrontDraw`
+- **Idle culling**: `IdleDistance` stops updates for distant entities
 
 ## Key Properties
 

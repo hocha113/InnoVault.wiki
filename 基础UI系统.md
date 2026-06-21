@@ -2,7 +2,7 @@
 
 # 什么是UIHandle？
 
-`UIHandle` 是 InnoVault 提供的通用UI系统基类，继承它即可让代码自动接入UI管线，无需手动注册到 tModLoader 的 `InterfaceLayers`。
+`UIHandle` 是 InnoVault 的 UI 基类。继承后自动接入 UI 管线，无需手动注册 `InterfaceLayers`。
 
 相比 tModLoader 原生的 `UIState`/`UIElement` 体系，`UIHandle` 在以下方面有所不同：
 
@@ -64,7 +64,7 @@
 
 ## 生命周期体系（Open/Close）
 
-UIHandle 提供了一套完整的开关生命周期，比手动维护一个布尔值要稳健得多。
+UIHandle 内置 `Open()` / `Close()` 生命周期与 `OpenProgress` 动画，比手写布尔开关更不易漏状态。
 
 ### 状态属性
 

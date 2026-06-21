@@ -2,13 +2,13 @@
 
 # DataModules 数据模块
 
-> InnoVault 提供了一套**通用模块化保存**框架。每个模块是一组带版本号的可序列化字段，由 `DataModuleStore` 聚合并持久化。
+> `DataModuleStore` 聚合并持久化多个带版本号的 `DataModule` 子类；每个模块是一组可序列化字段。
 
 ---
 
 ## 这是什么？何时使用？
 
-**DataModules** 把玩法数据拆成多个独立、可版本化的**模块**（`DataModule` 子类），再由 `DataModuleStore` 统一写入/读出一块 `TagCompound`。你决定这块标签挂在哪——`ModPlayer`、`ModSystem` 或嵌进 `SaveContent` 都可以。
+**DataModules** 把玩法数据拆成多个独立、可版本化的 `DataModule` 子类，由 `DataModuleStore` 统一写入/读出一块 `TagCompound`。标签挂在 `ModPlayer`、`ModSystem` 或嵌进 `SaveContent`，由你决定。
 
 **适合：**
 
@@ -92,7 +92,7 @@ flowchart LR
 
 - 模块需**公共无参构造函数**
 - `SaveKey` 默认为 `ModName/TypeName`，跨模组不可使用短类名
-- `DataModuleStore` **不绑定持久化位置**——存到哪里由你的钩子决定
+- `DataModuleStore` **不绑定持久化位置**；存到哪里由你的 `SaveData` / `LoadData` 钩子决定
 
 ---
 

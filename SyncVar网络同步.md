@@ -2,7 +2,7 @@
 
 # SyncVar 网络同步
 
-> InnoVault 提供基于特性标签 `[SyncVar]` 的**自动网络同步**机制，只需标记字段即可在多人游戏中自动序列化/反序列化。
+> `[SyncVar]` 标记字段后，`SyncVarManager` 在多人游戏中自动序列化/反序列化。
 
 ---
 
@@ -48,10 +48,10 @@ public class MyNPCOverride : NPCOverride
 `SyncVarManager` 的 `Send` / `Receive` 方法会自动处理所有标记字段：
 
 ```csharp
-// 发送 —— 将所有 [SyncVar] 字段写入 BinaryWriter
+// 发送：将所有 [SyncVar] 字段写入 BinaryWriter
 SyncVarManager.Send(myInstance, writer);
 
-// 接收 —— 从 BinaryReader 读取并设置所有 [SyncVar] 字段
+// 接收：从 BinaryReader 读取并设置所有 [SyncVar] 字段
 SyncVarManager.Receive(myInstance, reader);
 ```
 

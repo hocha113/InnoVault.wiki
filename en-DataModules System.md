@@ -2,13 +2,13 @@
 
 # DataModules System
 
-> InnoVault provides a **generic modular save** framework. Each module is a versioned set of serializable fields aggregated and persisted by `DataModuleStore`.
+> `DataModuleStore` aggregates and persists multiple versioned `DataModule` subclasses; each module is a set of serializable fields.
 
 ---
 
 ## What is this? When to use?
 
-**DataModules** splits gameplay data into independent, versioned **modules** (`DataModule` subclasses), then lets `DataModuleStore` read/write them as one `TagCompound`. You choose where that tag lives — `ModPlayer`, `ModSystem`, or nested inside `SaveContent`.
+**DataModules** splits gameplay data into independent, versioned `DataModule` subclasses. `DataModuleStore` reads/writes them as one `TagCompound`. Mount that tag on `ModPlayer`, `ModSystem`, or nested inside `SaveContent`.
 
 **Use when:**
 

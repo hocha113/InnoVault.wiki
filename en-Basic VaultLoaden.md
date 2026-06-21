@@ -2,7 +2,7 @@
 
 # What is VaultLoadenAttribute?
 
-`VaultLoadenAttribute` is an automatic resource loading attribute designed for `Terraria ModLoader` mod developers. By adding this attribute to static fields, properties, or **classes**, resources such as textures and sounds can be automatically assigned without manual loading, simplifying resource management.
+`VaultLoadenAttribute` auto-loads textures, sounds, shaders, etc. onto static fields, properties, or **classes**, replacing hand-written `ModContent.Request` calls.
 
 ## Basic Features
 
@@ -284,7 +284,7 @@ The system automatically scans and registers all classes that inherit from `Vaul
 
 ---
 
-## Comprehensive Example
+## Full example
 
 ```csharp
 public class AssetClass1

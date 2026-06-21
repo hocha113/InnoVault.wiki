@@ -2,7 +2,7 @@
 
 # SyncVar Network Sync
 
-> InnoVault provides an **automatic network synchronization** mechanism based on the `[SyncVar]` attribute — just mark fields and they will be automatically serialized/deserialized in multiplayer.
+> Mark fields with `[SyncVar]`; `SyncVarManager` serializes them in multiplayer automatically.
 
 ---
 

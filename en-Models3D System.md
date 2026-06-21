@@ -2,7 +2,7 @@
 
 # Models3D System
 
-> InnoVault provides a **3D model loading and rendering** framework supporting OBJ / glTF import, skinned animation, layered drawing, integrated with the `RenderHandle` pipeline.
+> OBJ / glTF loading and layered 3D drawing on the `RenderHandle` pipeline; includes skinned animation.
 
 **Client / GPU only:** On `Main.dedServ`, loading returns `Vault3DModel.Empty` and no GPU resources are created.
 

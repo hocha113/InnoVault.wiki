@@ -4,7 +4,7 @@
 
 ## 这个项目是做什么的？
 
-**InnoVault**（当前版本 **1.9.89**）是一个羽量级的**API**模组，它为社区开发者提供一系列便捷的代码支持。
+**InnoVault**（当前版本 **1.9.89**）是轻量级 **API** 前置模组，为 tModLoader 模组开发提供共享库。
 
 目前包含以下核心系统：
 
@@ -12,10 +12,10 @@
 |------|------|------|
 | **模组前置引用** | build.txt 配置、DLL 引用与 IVaultLoader 接入 | [查看文档](https://github.com/hocha113/InnoVault/wiki/模组前置引用) |
 | **VaultLoaden 自动资源加载** | 通过特性标签自动加载纹理、音效、着色器等资源 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签) |
-| **PRT 粒子系统** | 高度自定义的粒子效果系统，支持多种混合模式 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) |
+| **PRT 粒子系统** | 自定义粒子，多种混合模式与分层绘制 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础PRT粒子系统) |
 | **RenderHandle 渲染管线** | 客户端分层绘制与 RT 后处理；PRT / Models3D / Actor 的共享渲染基类 | [查看文档](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线) |
-| **TP 物块实体系统** | 功能强大的物块处理器，支持网络同步与持久化存储 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
-| **UI 系统** | 灵活的UI框架，支持多层渲染与独立逻辑更新 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |
+| **TP 物块实体系统** | 物块处理器，网络同步与持久化 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础TP物块实体) |
+| **UI 系统** | UIHandle：多层渲染与独立逻辑更新 | [查看文档](https://github.com/hocha113/InnoVault/wiki/基础UI系统) |
 | **SaveContent 保存系统** | 基于 NBT 的泛型数据持久化框架 | [查看文档](https://github.com/hocha113/InnoVault/wiki/SaveContent保存系统) |
 | **Override 覆写系统** | 物品/玩家/NPC 行为覆写（ItemOverride、PlayerOverride、NPCOverride） | [查看文档](https://github.com/hocha113/InnoVault/wiki/Override覆写系统) |
 | **SyncVar 网络同步** | 基于特性标签的字段网络自动同步 | [查看文档](https://github.com/hocha113/InnoVault/wiki/SyncVar网络同步) |
@@ -42,27 +42,21 @@
 12. [Narrative叙事系统](https://github.com/hocha113/InnoVault/wiki/Narrative叙事系统) — 对话与叙事
 13. [Models3D三维模型系统](https://github.com/hocha113/InnoVault/wiki/Models3D三维模型系统) — 3D 模型与动画
 
-**进阶系统阅读建议：** RenderHandle、DataModules、Narrative、Models3D 均按「五分钟上手 → Level 1/2/3 递进 → API 速查 → FAQ」组织；叙事进度持久化请先读 DataModules 再读 Narrative。读 Models3D 前建议先了解 RenderHandle 管线。
-
-您可以使用它来实现各种效果，无需从最基础的代码开始搭建。
+**进阶系统阅读建议：** RenderHandle、DataModules、Narrative、Models3D 按「五分钟上手 → Level 1/2/3 → API 速查 → FAQ」组织。叙事进度持久化先读 DataModules 再读 Narrative；Models3D 前先读 RenderHandle。
 
 ## 如何使用这个模组？
 
-我默认您使用**VS2022**进行**TML开发**，您只需要将该模组作为前置依赖，在适当的项目配置后，即可在开发过程中使用模组提供的API。
-
-您可以下载源代码自行编译，以获得模组的dll可执行文件，并在项目中引用。
-
-具体的操作过程请查看:[基本模组前置引用](https://github.com/hocha113/InnoVault/wiki/%E6%A8%A1%E7%BB%84%E5%89%8D%E7%BD%AE%E5%BC%95%E7%94%A8 "点击跳转该章节")
+在 **build.txt** 添加 `modReferences = InnoVault@1.9`，引用 InnoVault.dll 后即可调用其 API。详细步骤见 [模组前置引用](https://github.com/hocha113/InnoVault/wiki/%E6%A8%A1%E7%BB%84%E5%89%8D%E7%BD%AE%E5%BC%95%E7%94%A8)。
 
 ## 示例模组
 
-推荐参考 **[InnoVaultExample](https://github.com/hocha113/InnoVaultExample)** 项目，其中包含了各系统的实际使用示例。
+推荐参考 **[InnoVaultExample](https://github.com/hocha113/InnoVaultExample)**，含各系统的可运行示例。
 
 ## 注意事项
 
-开发者可以自行使用**InnoVault**的源代码并进行编辑和修改，但请不要直接将源代码内置到您的模组中，这会违反模组的开源规定。
+开发者可自由使用、修改 InnoVault 源码，但不要将源码直接打包进你的模组（违反开源协议）。
 
-虽然我不推荐，但您可以直接内置**InnoVault**的dll执行文件并进行内部引用，这样可以不用将**InnoVault**作为前置，但如果您要这样做，请在模组简介中提及**InnoVault**。
+若内置 InnoVault.dll 而不设前置，请在模组简介中注明 **InnoVault**。
 
 ---
 

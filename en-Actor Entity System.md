@@ -2,7 +2,7 @@
 
 # Actor Entity System
 
-> InnoVault provides an **Actor system** independent of Terraria's native entities, supporting custom entity spawning, AI updates, multi-layer drawing, and network synchronization.
+> Custom entities outside vanilla NPCs/projectiles: spawn, AI, layered draw, net sync.
 
 ---
 

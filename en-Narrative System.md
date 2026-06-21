@@ -2,7 +2,7 @@
 
 # Narrative System
 
-> InnoVault provides a **declarative narrative framework** that separates story content (dialogue, choices, popups, branches) from runtime (playback, progress, scheduling, UI).
+> Declarative narrative: describe story graphs (dialogue, choices, popups, branches) with a C# chain API; the framework handles playback, progress, scheduling, and UI.
 
 **Client-only:** Narrative UI and `NarrativeRunner` run on the client only; skipped on `Main.dedServ`.
 
@@ -77,7 +77,7 @@ flowchart TB
 | Component | Description |
 |-----------|-------------|
 | `NarrativeScenario` | Scenario base: Key, style, content, policy |
-| `NarrativeComposer` | Chain builder — recommended authoring entry |
+| `NarrativeComposer` | Chain builder; primary authoring entry |
 | `NarrativeGraph` / `NarrativeNode` | Ordered nodes + label index |
 | `NarrativeRunner` | Start, queue, tick, completion |
 | `NarrativeScheduler` | Declarative auto-trigger |
@@ -94,7 +94,7 @@ Minimal scenario + manual `Begin()` (see 5-minute example). Key points:
 
 - Scenarios are **autoloaded**; `Key` defaults to `ModName/TypeName`
 - New scenarios **queue** when a session is already active
-- Localization is consumer responsibility — pass final strings to `Say`
+- Localization is your job; pass final translated strings to `Say`
 
 ### Inject host services (`Mod.Load`)
 
@@ -226,7 +226,7 @@ public class MyNarrativeSync : INarrativeSyncService
 NarrativeServices.Sync = new MyNarrativeSync();
 ```
 
-**Source behavior:** Framework calls `Sync?.SyncProgress(key, ScenarioProgress.Completed)` only when a scenario **fully finishes** (`NarrativeRunner.FinalizeCompleted`). `Triggered`, choices, and flags are **not** auto-synced — handle those in your `INarrativeProgressStore` or `Command` nodes.
+**Source behavior:** Framework calls `Sync?.SyncProgress(key, ScenarioProgress.Completed)` only when a scenario **fully finishes** (`NarrativeRunner.FinalizeCompleted`). `Triggered`, choices, and flags are not auto-synced; handle those in `INarrativeProgressStore` or `Command` nodes.
 
 **Recommended MP model:**
 
@@ -325,7 +325,7 @@ Factories: `Popups.Reward(...)`, `Popups.Message(...)`.
 | Policy uses stale player data | Cached state in `ConfigurePolicy()`; use live delegates |
 | Reward popup doesn't grant items | No `IRewardGrantService` |
 | Progress lost after reload | `NarrativeServices.Progress` still default in-memory store |
-| Teammates don't see dialogue | By design — UI is local; sync **outcomes** via Sync |
+| Teammates don't see dialogue | Expected: UI is local only; sync **outcomes** via Sync, not UI |
 | `When(...)` ignores world changes | Each `Begin` rebuilds graph; ensure conditions are inside `When` |
 
 ---

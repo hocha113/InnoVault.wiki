@@ -2,17 +2,17 @@
 
 # Override System
 
-> InnoVault provides three types of Override base classes for **overriding the behavior** of Items, Players, and NPCs in a singleton pattern, without modifying original code.
+> Three Override base classes (Item / Player / NPC): singleton behavior overrides by `TargetID` without editing vanilla code.
 
 ---
 
 ## Overview
 
-The Override system is built on `VaultType<T>`, binding to specific game objects via `TargetID`. Compared to tModLoader's native `GlobalItem`/`GlobalNPC`, the Override system offers:
+Override is built on `VaultType<T>` and binds via `TargetID`. Compared to tModLoader `GlobalItem` / `GlobalNPC`:
 
 - **Precise ID matching**: Bind to specific items/NPCs via `TargetID`
 - **Universal override**: `TargetID = -1` applies to all objects
-- **Dual-layer hooks**: Most behaviors provide both standard hooks and `On_` prefix hooks — the latter can **interrupt** the subsequent execution chain
+- **Dual-layer hooks**: Standard hooks plus `On_` prefix hooks; the latter can **interrupt** the rest of the chain
 - **Query system**: `TryFetchByID` / `GetOverride<T>()` for quick instance retrieval
 
 | Component | Base Class | Purpose |
@@ -309,10 +309,10 @@ public override void LoadData(TagCompound tag) {
 NPCOverride provides multiple network sync mechanisms:
 
 ```csharp
-// 1. ai[] auto-sync — just set npc.netUpdate = true
+// 1. ai[] auto-sync: set npc.netUpdate = true
 npc.netUpdate = true;
 
-// 2. Additional data sync — set NetOtherWorkSend (server-side only)
+// 2. Additional data sync: set NetOtherWorkSend (server-side only)
 NetOtherWorkSend = true;
 
 // 3. Override custom network data

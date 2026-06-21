@@ -2,7 +2,7 @@
 
 # Narrative 叙事系统
 
-> InnoVault 提供了一套**声明式叙事框架**，将剧情内容（对话、选项、弹窗、分支）与运行时（播放、进度、调度、UI 展示）分离。
+> 声明式叙事框架：用 C# 链式 API 描述剧情图（对话、选项、弹窗、分支），框架负责播放、进度、调度与 UI。
 
 **客户端专用：** 叙事 UI 与 `NarrativeRunner` 仅在客户端运行；服务端 `Main.dedServ` 下自动跳过。
 
@@ -94,7 +94,7 @@ flowchart TB
 
 - 场景由 tModLoader **自动加载**；`Key` 默认为 `ModName/TypeName`
 - 若当前已有会话，新场景会**自动入队**
-- 本地化由消费者负责——`Say` 传入已翻译的最终字符串
+- 本地化由消费者负责；`Say` 传入已翻译的最终字符串
 
 ### 注入宿主服务（`Mod.Load`）
 
@@ -228,7 +228,7 @@ public class MyNarrativeSync : INarrativeSyncService
 NarrativeServices.Sync = new MyNarrativeSync();
 ```
 
-**源码行为：** 框架仅在场景**完整播放完毕**时调用 `Sync?.SyncProgress(key, ScenarioProgress.Completed)`（见 `NarrativeRunner.FinalizeCompleted`）。`Triggered` / 选项 / Flag 不会自动同步——需在你的 `INarrativeProgressStore` 实现或 `Command` 节点中自行发包。
+**源码行为：** 框架仅在场景**完整播放完毕**时调用 `Sync?.SyncProgress(key, ScenarioProgress.Completed)`（见 `NarrativeRunner.FinalizeCompleted`）。`Triggered`、选项与 Flag 不会自动同步；需在 `INarrativeProgressStore` 或 `Command` 节点中自行发包。
 
 **推荐多人模式：**
 
@@ -327,7 +327,7 @@ NarrativeServices.Sync = new MyNarrativeSync();
 | Policy 用了过期的玩家数据 | 在 `ConfigurePolicy()` 内缓存了状态；应写入委托实时读取 |
 | 奖励弹窗点了没给物品 | 未设置 `IRewardGrantService` |
 | 读档后剧情进度丢失 | `NarrativeServices.Progress` 仍为默认内存 Store |
-| 多人队友看不到对话 | 设计如此——UI 仅本地；用 Sync 同步**结果**而非 UI |
+| 多人队友看不到对话 | 预期行为：UI 仅本地；用 Sync 同步**结果**，不同步 UI |
 | `When(...)` 不随世界变化 | 每次 `Begin` 会重新 `Build`；确认条件在 `When` 内而非 Policy 创建时采样 |
 
 ---

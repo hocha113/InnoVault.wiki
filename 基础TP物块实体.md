@@ -1,16 +1,16 @@
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-TP-Entity)
 
-# 什么是TileProcessor？
+# 什么是 TileProcessor？
 
-`TileProcessor`是一种功能类似于 `TileEntity`的实体，它附着在物块上，进行独立的逻辑更新和绘制更新，用于制作各种关于物块的高级效果。
+`TileProcessor` 是附着在物块上的独立实体，逻辑与绘制与 `TileEntity` 类似，用于物块级高级效果。
 
-它与 `TileEntity`的区别在于：
-- **更独立**：`TileProcessor`是一个完全独立的实体系统，无需在Tile代码中编写任何特殊逻辑
-- **自动挂载**：只需指定 `TargetTileID`，系统会自动为世界中所有匹配的物块创建TP实体
-- **内置网络同步**：提供完整的多人模式数据同步方案
-- **持久化存储**：支持 `SaveData`/`LoadData` 进行世界存档数据持久化
-- **多层绘制**：提供 `PreTileDraw`、`BackDraw`、`Draw`、`FrontDraw` 四个绘制层
-- **性能优化**：支持 `IdleDistance` 空闲距离，自动停止远处实体的更新
+与 `TileEntity` 的区别：
+- **更独立**：独立实体系统，Tile 代码无需特殊逻辑
+- **自动挂载**：指定 `TargetTileID` 后，匹配物块自动创建 TP 实体
+- **内置网络同步**：多人字段同步
+- **持久化**：`SaveData` / `LoadData` 写入世界存档
+- **多层绘制**：`PreTileDraw`、`BackDraw`、`Draw`、`FrontDraw`
+- **空闲裁剪**：`IdleDistance` 停止远处实体更新
 
 ## 关键属性一览
 

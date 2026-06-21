@@ -2,7 +2,7 @@
 
 # SaveContent Save System
 
-> InnoVault provides a generic save framework based on NBT (`TagCompound`), supporting mod-level and world-level data persistence.
+> NBT (`TagCompound`) save framework for mod-global and world-level persistence.
 
 ---
 
@@ -122,19 +122,19 @@ public class MyWorldData : SaveWorld
 ### Save/Load Methods
 
 ```csharp
-// ——— Global batch operations ———
+// Global batch operations
 SaveContent<T>.DoSave();              // Save all T-type instances to the same file
 SaveContent<T>.DoLoad(forceReload);   // Load all T-type instances
 
-// ——— Single instance operations (recommended) ———
+// Single instance operations (preferred)
 SaveContent<T>.DoSave<TTarget>();     // Save only the specified type, does not affect other data
 SaveContent<T>.DoLoad<TTarget>();     // Load only the specified type
 
-// ——— ISaveContent interface operations ———
+// ISaveContent interface operations
 SaveContent<T>.DoSave(ISaveContent);  // Save via interface
 SaveContent<T>.DoLoad(ISaveContent);  // Load via interface
 
-// ——— Get instance ———
+// Get instance
 SaveContent<T>.GetInstance<TTarget>();
 ```
 

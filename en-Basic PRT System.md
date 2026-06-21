@@ -2,11 +2,11 @@
 
 # What is PRT?
 
-**PRT** is short for '**particle**', used to distinguish it from other particle systems.
+**PRT** (**P**article **R**ender **T**ype) is InnoVault's particle system, named to distinguish it from vanilla **Dust**.
 
-Compared to the vanilla **Dust** system, the **PRT** system provided by **InnoVault** offers far greater customization, letting developers implement more complex particle effects with less boilerplate.
+Compared to Dust, PRT supports custom blend modes, shaders, layered draw, and object pooling. The workflow mirrors projectile classes.
 
-Features of the PRT system:
+Features:
 - **Multiple draw blend modes** (AlphaBlend, AdditiveBlend, NonPremultiplied)
 - **Shader support** (attachable `ArmorShaderData`)
 - **Historical position/rotation caches** (for trail effects)
@@ -20,9 +20,7 @@ Features of the PRT system:
 
 ## BasePRT
 
-`BasePRT` is the base class for PRT entities. Inherit from it to create custom particle effects.
-
-The development workflow for **PRT** entities mirrors that of projectiles. Each instance has its own independent field space and does not interfere with other particles.
+`BasePRT` is the PRT base class. Each instance has its own fields; the workflow mirrors projectile classes.
 
 ### Key Properties
 

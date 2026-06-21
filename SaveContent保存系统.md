@@ -2,7 +2,7 @@
 
 # SaveContent 保存系统
 
-> InnoVault 提供了一套基于 NBT（`TagCompound`）的泛型保存框架，支持模组级别和世界级别的数据持久化。
+> 基于 NBT（`TagCompound`）的保存框架；模组级与世界级持久化。
 
 ---
 
@@ -122,19 +122,19 @@ public class MyWorldData : SaveWorld
 ### 保存/加载方法
 
 ```csharp
-// ——— 全局批量操作 ———
+// Global batch operations
 SaveContent<T>.DoSave();              // 保存所有 T 类型实例到同一文件
 SaveContent<T>.DoLoad(forceReload);   // 加载所有 T 类型实例
 
-// ——— 单实例操作（推荐）———
+// Single instance operations (preferred)
 SaveContent<T>.DoSave<TTarget>();     // 仅保存指定类型，不影响其他数据
 SaveContent<T>.DoLoad<TTarget>();     // 仅加载指定类型
 
-// ——— ISaveContent 接口操作 ———
+// ISaveContent interface operations
 SaveContent<T>.DoSave(ISaveContent);  // 通过接口保存
 SaveContent<T>.DoLoad(ISaveContent);  // 通过接口加载
 
-// ——— 获取实例 ———
+// Get instance
 SaveContent<T>.GetInstance<TTarget>();
 ```
 

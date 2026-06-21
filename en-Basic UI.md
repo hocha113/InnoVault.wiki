@@ -2,7 +2,7 @@
 
 # What is UIHandle?
 
-`UIHandle` is the base class for InnoVault's general-purpose UI system. Inheriting from it wires your code into the UI pipeline automatically — no manual `InterfaceLayers` registration required.
+`UIHandle` is InnoVault's UI base class. Inherit it to join the UI pipeline without manual `InterfaceLayers` registration.
 
 Compared to tModLoader's `UIState`/`UIElement` system, `UIHandle` differs in the following ways:
 
@@ -64,7 +64,7 @@ Compared to tModLoader's `UIState`/`UIElement` system, `UIHandle` differs in the
 
 ## Open/Close Lifecycle
 
-UIHandle provides a full open/close lifecycle. It's more robust than manually maintaining a boolean flag.
+UIHandle ships `Open()` / `Close()` lifecycle and `OpenProgress` animation; less error-prone than a hand-rolled boolean.
 
 ### State Properties
 

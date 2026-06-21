@@ -2,7 +2,7 @@
 
 # Models3D 三维模型系统
 
-> InnoVault 提供了一套 **3D 模型加载与渲染** 框架，支持 OBJ / glTF 导入、蒙皮动画、分层绘制，并挂载在 `RenderHandle` 渲染管线上。
+> OBJ / glTF 加载与分层 3D 绘制，挂载在 `RenderHandle` 管线上；含蒙皮动画。
 
 **客户端 / GPU 专用：** 服务端 `Main.dedServ` 下加载返回 `Vault3DModel.Empty`，不会创建 GPU 资源。
 

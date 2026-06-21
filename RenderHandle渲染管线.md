@@ -2,7 +2,7 @@
 
 # RenderHandle 渲染管线
 
-> InnoVault 提供统一的 **客户端渲染管线** 抽象层，将 Terraria 多个原生绘制阶段整理为可重写的虚方法，并自动管理 `RenderTarget2D` 与实例排序。
+> 客户端渲染管线抽象：把 Terraria 原生绘制阶段映射为可重写的虚方法，并管理 `RenderTarget2D` 与实例排序。
 
 **客户端 / GPU 专用：** 服务端 `Main.dedServ` 下不会创建 `ScreenTargets`，`UpdateBySystem` 与所有绘制钩子均不运行。
 

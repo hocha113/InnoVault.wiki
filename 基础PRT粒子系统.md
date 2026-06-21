@@ -1,12 +1,12 @@
 ﻿[English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
 
-# 什么是PRT?
+# 什么是 PRT？
 
-**PRT**是粒子'**particle**'的一种缩写，用于区分其他的**particle**系统。
+**PRT**（**P**article **R**ender **T**ype）是 InnoVault 的粒子系统，与原版 **Dust** 区分命名。
 
-相对于原版的**Dust**系统，**InnoVault**所提供的**PRT**系统拥有更高的自定义空间，允许开发者更加快捷地实现更为复杂的粒子效果。
+相对 Dust，PRT 支持自定义混合模式、着色器、分层绘制与对象池；开发流程类似弹幕类。
 
-PRT系统支持以下特性：
+主要特性：
 - **多种绘制混合模式**（Alpha混合、加法混合、非预乘混合）
 - **着色器支持**（可附加 `ArmorShaderData`）
 - **历史位置/旋转缓存**（用于拖尾效果）
@@ -20,9 +20,7 @@ PRT系统支持以下特性：
 
 ## BasePRT
 
-`BasePRT`是PRT实体的基类，继承它以实现各种特殊粒子效果。
-
-**PRT**实体的实现和开发过程与弹幕类相似。每一个**PRT**实体都是独立的实例，拥有独立的字段空间，互不干扰。
+`BasePRT` 是 PRT 基类。每个实例独立字段，互不干扰；实现方式与弹幕类相近。
 
 ### 关键属性一览
 

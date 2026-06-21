@@ -2,17 +2,17 @@
 
 # Override 覆写系统
 
-> InnoVault 提供了三类 Override 基类，用于**以单实例方式覆写**物品、玩家、NPC 的行为，无需修改原始代码。
+> 三类 Override 基类（Item / Player / NPC）：按 `TargetID` 单实例覆写行为，无需改原版代码。
 
 ---
 
 ## 概述
 
-Override 系统基于 `VaultType<T>` 构建，通过 `TargetID` 绑定到指定的游戏对象。相比 tModLoader 原生的 `GlobalItem`/`GlobalNPC`，Override 系统提供了：
+Override 基于 `VaultType<T>`，通过 `TargetID` 绑定游戏对象。相对 tModLoader 的 `GlobalItem` / `GlobalNPC`：
 
 - **ID 精确匹配**：通过 `TargetID` 绑定到特定物品/NPC
 - **通用覆写**：`TargetID = -1` 可以对所有对象生效
-- **双层钩子**：大多数行为同时提供标准钩子和 `On_` 前缀钩子，后者可以**阻断**后续执行链
+- **双层钩子**：大多数行为有标准钩子与 `On_` 前缀钩子；后者可**阻断**后续执行链
 - **查询系统**：`TryFetchByID` / `GetOverride<T>()` 快速获取实例
 
 | 组件 | 基类 | 用途 |
@@ -309,10 +309,10 @@ public override void LoadData(TagCompound tag) {
 NPCOverride 提供多种网络同步机制：
 
 ```csharp
-// 1. ai[] 自动同步 —— 设置 npc.netUpdate = true 即可
+// 1. ai[] 自动同步：设置 npc.netUpdate = true 即可
 npc.netUpdate = true;
 
-// 2. 额外数据同步 —— 设置 NetOtherWorkSend（仅服务端有效）
+// 2. 额外数据同步：设置 NetOtherWorkSend（仅服务端有效）
 NetOtherWorkSend = true;
 
 // 3. 重载自定义网络数据

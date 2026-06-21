@@ -2,7 +2,7 @@
 
 # RenderHandle Pipeline
 
-> InnoVault provides a unified **client-side render pipeline** abstraction that maps Terraria's native draw stages into overridable virtual methods, with automatic `RenderTarget2D` management and instance ordering.
+> Client render pipeline: maps Terraria draw stages to overridable virtual methods; manages `RenderTarget2D` and instance ordering.
 
 **Client / GPU only:** On dedicated server (`Main.dedServ`), `ScreenTargets` are not created and `UpdateBySystem` plus all draw hooks are skipped.
 
