@@ -1,3 +1,11 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## Expanded coverage on innovault.wiki
+
+- [Content and Rendering (chapter index)](https://innovault.wiki/en/content/)
+- [Utilities: UI and Text](https://innovault.wiki/en/utilities/ui-text/)
+- [Menu Override](https://innovault.wiki/en/overrides/menu/)
+
 [中文版本](https://github.com/hocha113/InnoVault/wiki/基础UI系统)
 
 # What is UIHandle?

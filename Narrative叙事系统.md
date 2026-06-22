@@ -1,3 +1,11 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## innovault.wiki 扩展内容
+
+- [叙事（章节索引）](https://innovault.wiki/cn/narrative/)
+- [场景编写 (Scenarios)](https://innovault.wiki/cn/narrative/scenarios/)
+- [呈现与调度 (Presentation)](https://innovault.wiki/cn/narrative/presentation/)
+
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Narrative-System)
 
 # Narrative 叙事系统

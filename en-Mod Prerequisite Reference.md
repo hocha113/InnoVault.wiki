@@ -1,3 +1,13 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## Expanded coverage on innovault.wiki
+
+- [Installation and Reference](https://innovault.wiki/en/getting-started/installation/)
+- [IVaultLoader Integration](https://innovault.wiki/en/getting-started/ivault-loader/)
+- [Architecture Overview](https://innovault.wiki/en/core/architecture/)
+- [VaultType Registry](https://innovault.wiki/en/core/vault-type/)
+- [Getting Started](https://innovault.wiki/en/getting-started/)
+
 [中文版本](https://github.com/hocha113/InnoVault/wiki/模组前置引用)
 
 ## Mod prerequisite setup

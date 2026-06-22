@@ -1,3 +1,11 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## innovault.wiki 扩展内容
+
+- [高级主题（章节索引）](https://innovault.wiki/cn/advanced/)
+- [Cinematics 过场动画](https://innovault.wiki/cn/advanced/cinematics/)
+- [Storages 存储抽象](https://innovault.wiki/cn/advanced/storages/)
+
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Models3D-System)
 
 # Models3D 三维模型系统

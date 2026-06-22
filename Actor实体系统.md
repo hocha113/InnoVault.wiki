@@ -1,3 +1,9 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## innovault.wiki 扩展内容
+
+- [持久化与网络（章节索引）](https://innovault.wiki/cn/persistence/)
+
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Actor-Entity-System)
 
 # Actor 实体系统

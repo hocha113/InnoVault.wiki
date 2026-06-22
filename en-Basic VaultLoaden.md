@@ -1,4 +1,12 @@
-﻿[中文版本](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签)
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## Expanded coverage on innovault.wiki
+
+- [Core Concepts](https://innovault.wiki/en/core/)
+- [VaultType Registry](https://innovault.wiki/en/core/vault-type/)
+- [Architecture Overview](https://innovault.wiki/en/core/architecture/)
+
+[中文版本](https://github.com/hocha113/InnoVault/wiki/基础自动加载标签)
 
 # What is VaultLoadenAttribute?
 

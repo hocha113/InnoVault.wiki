@@ -1,3 +1,10 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## Expanded coverage on innovault.wiki
+
+- [Persistence and Networking (chapter index)](https://innovault.wiki/en/persistence/)
+- [Narrative Scenarios](https://innovault.wiki/en/narrative/scenarios/)
+
 [中文版本](https://github.com/hocha113/InnoVault/wiki/DataModules数据模块)
 
 # DataModules System

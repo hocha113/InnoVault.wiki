@@ -1,3 +1,11 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## Expanded coverage on innovault.wiki
+
+- [Content and Rendering (chapter index)](https://innovault.wiki/en/content/)
+- [Trails](https://innovault.wiki/en/content/trails/)
+- [BaseHeldProj](https://innovault.wiki/en/content/base-held-proj/)
+
 [中文版本](https://github.com/hocha113/InnoVault/wiki/RenderHandle渲染管线)
 
 # RenderHandle Pipeline

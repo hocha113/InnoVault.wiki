@@ -1,3 +1,18 @@
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## innovault.wiki 扩展内容
+
+- [Override 覆写系统（完整索引）](https://innovault.wiki/cn/overrides/)
+- [ItemOverride](https://innovault.wiki/cn/overrides/item/)
+- [NPCOverride](https://innovault.wiki/cn/overrides/npc/)
+- [PlayerOverride](https://innovault.wiki/cn/overrides/player/)
+- [ProjOverride](https://innovault.wiki/cn/overrides/projectile/)
+- [ItemUseAnimation](https://innovault.wiki/cn/overrides/item-use-animation/)
+- [MenuOverride](https://innovault.wiki/cn/overrides/menu/)
+- [TileOverride](https://innovault.wiki/cn/overrides/tile/)
+- [SceneOverride](https://innovault.wiki/cn/overrides/scene/)
+- [GlobalDustOverride](https://innovault.wiki/cn/overrides/global-dust/)
+
 [English version](https://github.com/hocha113/InnoVault/wiki/en-Override-System)
 
 # Override 覆写系统

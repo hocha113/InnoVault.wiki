@@ -1,4 +1,12 @@
-﻿[English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
+﻿> **Documentation moved:** This page is archived. See the up-to-date guide at [innovault.wiki](https://innovault.wiki).
+
+## innovault.wiki 扩展内容
+
+- [内容与渲染（章节索引）](https://innovault.wiki/cn/content/)
+- [Trails 拖尾](https://innovault.wiki/cn/content/trails/)
+- [BaseHeldProj 持握弹幕](https://innovault.wiki/cn/content/base-held-proj/)
+
+[English version](https://github.com/hocha113/InnoVault/wiki/en-Basic-PRT-System)
 
 # 什么是 PRT？
 
